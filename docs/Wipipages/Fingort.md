@@ -4,19 +4,6 @@ this page is a ***parody*** of the [Actual Wikipedia article about ''Fingers'', 
 A fingort is a libm of the hoomin boedy and a type of diogit, an organ of special moving and sensation found in the honds of hoomins and other preemates. regualrly hoomins have five diogits, the bonies of which are termed fingort bonies, on each hond, although some peple have moe or feer than five due to conital un-fixes such as polydactie or oligodactie, or oopsie or meaning removement. The first diogit is the thubm, fellowed by indecks fingort, middil fingort, reeng fingort, and lil fingort or pinkee. According to diphrent definities, the thubm can be called a fingort, or no.
 
 Enlishh dictionarie describe fingort as meaning eether one of the five diogits inclooding the thubm, or one of the forre ekslooding the thubm (in which case they are nubmered from 1 to 4 starting with the indecks fingort closest to the thubm).
-
->[!SUMMARY] Table of Contents
->- [[Fingort#Fingort|Fingort]]
->    - [[Fingort#Atanomy|Atanomy]]
->        - [[Fingort#Skeletone|Skeletone]]
->        - [[Fingort#mussils|mussils]]
->        - [[Fingort#skeen|skeen]]
->        - [[Fingort#fingorttip scrunching in wouter|fingorttip scrunching in wouter]]
->        - [[Fingort#pink head-jello pointing|pink head-jello pointing]]
->        - [[Fingort#Ather aminals|Ather aminals]]
->    - [[Fingort#Clihnical signigifikanse|Clihnical signigifikanse]]
->        - [[Fingort#Amonalees, ouchies and colds|Amonalees, ouchies and colds]]
->    - [[Fingort#Etymolie|Etymolie]]
 ## Atanomy
 
 ### Skeletone

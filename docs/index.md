@@ -3,7 +3,7 @@
 <div align="center">(but why)</div>
 
 
-**!!!    THIS IS PARODY. IF YOU INTENDED TO GO TO** [***WIKIPEDIA,*** **CLICK HERE.](https://en.wikipedia.org/wiki/Main_Page)**
+**!!!    THIS IS PARODY. IF YOU INTENDED TO GO TO** [***WIKIPEDIA,*** **CLICK HERE.**](https://en.wikipedia.org/wiki/Main_Page)
 
 
 <div align="center">anyways knock yourself out lol</div>
