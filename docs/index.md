@@ -1,11 +1,13 @@
-# Obsidian Notes
+<div align="center"><h1>Wipikediu</h1></div>
+<div align="center">The feer enpiclocedia that anybody could edit</div>
+<div align="center">(but why)</div>
 
-Publish your public notes with MkDocs
 
-## Hello World!
+**!!!    THIS IS PARODY. IF YOU INTENDED TO GO TO** [***WIKIPEDIA,*** **CLICK HERE.](https://en.wikipedia.org/wiki/Main_Page)**
 
-The `index.md` in the `/docs` folder is the homepage you see here.
 
-The folders in `/docs` appear as the main sections on the navigation bar.
+<div align="center">anyways knock yourself out lol</div>
 
-The notes appear as pages within these sections. For example, [[Note 1]] in `Topic 1`
+| Aritcles:   |     | Latest Aritcle: |     | My faovorite so far             |     | Nmuber of Aritcles: |
+| ----------- | --- | --------------- | --- | ------------------------------- | --- | ------------------- |
+| [[Fingort]] |     | [[Fingort]]     |     | do i have a choice, [[Fingort]] |     | 1                   |
